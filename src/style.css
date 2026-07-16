@@ -207,7 +207,7 @@ border-radius:10px;
 
 
 .vehicle-image.innova {
-  background-image:url("./assets/inova.jpg");
+ background-image: url("./assets/toyota.jpg");
 }
 
 
@@ -216,7 +216,7 @@ border-radius:10px;
 }
 
 .vehicle-image.mercedes {
-  background-image:url("./assets/mercends.jpg");
+  background-image: url("./assets/mercends.jpg");
 }
 
 
@@ -370,7 +370,7 @@ border-radius:10px;
         rgba(0,0,0,0.75),
         rgba(20,20,50,0.75)
     ),
-    url("/images/luxury-car.jpg");
+   url("./assets/car-bg.jpg");
 
     background-size:cover;
     background-position:center;
